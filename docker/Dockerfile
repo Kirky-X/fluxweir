@@ -22,7 +22,7 @@
 #   运行阶段另有 ldd 门禁兜底：产物的每条动态依赖在运行 base 不可解即构建失败。
 # - 写全字面量而非 ${ARG} 拼接：dependabot-core 的 docker 解析器只对 FROM 行
 #   做正则匹配、不展开 ARG，拼接写法会让基础镜像脱离自动跟踪。
-FROM docker.io/library/rust:1.99-alpine3.24 AS build
+FROM docker.io/library/rust:1.100-alpine3.24 AS build
 
 # 构建参数
 ARG APP_NAME=fluxweir
