@@ -85,7 +85,7 @@ RUN --mount=type=bind,source=src,target=src \
 # 阶段 2: 运行阶段 (Runtime Stage)
 # 使用最小化 Alpine 镜像，只包含运行时依赖
 #------------------------------------------------------------------------------
-FROM docker.io/library/alpine:3.24 AS final
+FROM docker.io/library/alpine:3.25 AS final
 
 # 标签信息
 # base.name 为元数据，必须跟随上面的 runtime FROM 同步修改
